@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30309.148
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "ETL_DW_Vendas_SSIS", "ETL_DW_Vendas_SSIS.dtproj", "{AB2BD001-5249-41C6-AD4C-BB19AD4F1F44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB2BD001-5249-41C6-AD4C-BB19AD4F1F44}.Development|Default.ActiveCfg = Development
+		{AB2BD001-5249-41C6-AD4C-BB19AD4F1F44}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0170B62E-44AF-442C-91AE-282EBBCA25D4}
+	EndGlobalSection
+EndGlobal

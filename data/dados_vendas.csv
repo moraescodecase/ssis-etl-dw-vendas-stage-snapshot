@@ -1,0 +1,141 @@
+ID_VENDA;CODIGO_PRODUTO;NOME_PRODUTO;CATEGORIA_PRODUTO;MARCA_PRODUTO;CODIGO_CLIENTE;NOME_CLIENTE;IDADE_CLIENTE;SEXO;CIDADE_CLIENTE;DATA;QUANTIDADE;VALOR_TOTAL
+1;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;01/01/2023 00:00;2;10
+2;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;15/01/2023 00:00;1;5
+3;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;01/02/2023 00:00;3;15
+4;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;15/02/2023 00:00;1;20
+5;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;01/03/2023 00:00;2;10
+6;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;15/03/2023 00:00;1;5
+7;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;01/04/2023 00:00;4;80
+8;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;15/04/2023 00:00;2;10
+9;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;01/05/2023 00:00;3;15
+10;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;15/05/2023 00:00;1;20
+11;1;Camiseta;Vestuário;Marca A;4;Joana;40;f;Vitória;01/01/2023 00:00;2;10
+12;2;Calça;Vestuário;Marca B;5;Mario;35;m;Belo Horizonte;15/01/2023 00:00;1;5
+13;1;Camiseta;Vestuário;Marca A;6;Josefa;50;f;Rio de Janeiro;01/02/2023 00:00;3;15
+14;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;15/02/2023 00:00;1;20
+15;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;01/05/2023 00:00;3;15
+16;2;Calça;Vestuário;Marca B;8;Mariana;25;f;Rio de Janeiro;01/03/2023 00:00;2;10
+17;1;Camiseta;Vestuário;Marca A;9;Joselito;40;m;Belo Horizonte;15/03/2023 00:00;1;5
+18;3;Sapato;Calçados;Marca C;10;Joelma;40;f;Vitória;01/04/2023 00:00;4;80
+19;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;15/04/2023 00:00;2;100
+20;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;15/05/2023 00:00;1;20
+21;3;Sapato;Calçados;Marca C;11;Josildo;40;m;Vitória;16/05/2023 00:00;2;40
+22;3;Sapato;Calçados;Marca C;12;Jorgete;40;m;Goiania;17/05/2023 00:00;4;40
+23;3;Sapato;Calçados;Marca C;13;Jenival;40;m;Ubatuba;18/05/2023 00:00;5;30
+24;3;Sapato;Calçados;Marca C;14;Jenildo;41;m;Uberaba;19/05/2023 00:00;6;30
+25;2;Calça;Vestuário;Marca B;15;Jorge;33;m;Mogi das Cruzes;20/04/2023 00:00;2;50
+26;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;01/01/2020 00:00;5;15
+27;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;15/02/2020 00:00;5;15
+28;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;01/03/2024 00:00;4;20
+29;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;15/04/2025 00:00;4;40
+30;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;01/04/2024 00:00;5;40
+31;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;15/05/2025 00:00;6;40
+32;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;01/04/2021 00:00;5;40
+33;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;15/05/2021 00:00;6;40
+34;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;16/03/2022 00:00;4;40
+35;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;01/05/2022 00:00;4;25
+36;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;01/01/2027 00:00;2;10
+37;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;02/01/2027 00:00;1;5
+38;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;03/01/2027 00:00;3;15
+39;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;04/01/2027 00:00;1;20
+40;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;05/01/2027 00:00;2;10
+41;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;06/01/2027 00:00;1;5
+42;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;07/01/2027 00:00;4;80
+43;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;08/01/2027 00:00;2;10
+44;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;09/01/2027 00:00;3;15
+45;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;10/01/2027 00:00;1;20
+46;1;Camiseta;Vestuário;Marca A;4;Joana;40;f;Vitória;11/01/2027 00:00;2;10
+47;2;Calça;Vestuário;Marca B;5;Mario;35;m;Belo Horizonte;12/01/2027 00:00;1;5
+48;1;Camiseta;Vestuário;Marca A;6;Josefa;50;f;Rio de Janeiro;13/01/2027 00:00;3;15
+49;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;14/01/2027 00:00;1;20
+50;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;15/01/2027 00:00;3;15
+51;2;Calça;Vestuário;Marca B;8;Mariana;25;f;Rio de Janeiro;16/01/2027 00:00;2;10
+52;1;Camiseta;Vestuário;Marca A;9;Joselito;40;m;Belo Horizonte;17/01/2027 00:00;1;5
+53;3;Sapato;Calçados;Marca C;10;Joelma;40;f;Vitória;18/01/2027 00:00;4;80
+54;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;19/01/2027 00:00;2;100
+55;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;20/01/2027 00:00;1;20
+56;3;Sapato;Calçados;Marca C;11;Josildo;40;m;Vitória;21/01/2027 00:00;2;40
+57;3;Sapato;Calçados;Marca C;12;Jorgete;40;m;Goiania;22/01/2027 00:00;4;40
+58;3;Sapato;Calçados;Marca C;13;Jenival;40;m;Ubatuba;23/01/2027 00:00;5;30
+59;3;Sapato;Calçados;Marca C;14;Jenildo;41;m;Uberaba;24/01/2027 00:00;6;30
+60;2;Calça;Vestuário;Marca B;15;Jorge;33;m;Mogi das Cruzes;25/01/2027 00:00;2;50
+61;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;26/01/2027 00:00;5;15
+62;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;27/01/2027 00:00;5;15
+63;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;28/01/2027 00:00;4;20
+64;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;29/01/2027 00:00;4;40
+65;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;30/01/2027 00:00;5;40
+66;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;31/01/2027 00:00;6;40
+67;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;01/02/2027 00:00;5;40
+68;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;02/02/2027 00:00;6;40
+69;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;03/02/2027 00:00;4;40
+70;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;04/02/2027 00:00;4;25
+71;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;01/01/2028 00:00;2;10
+72;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;02/01/2028 00:00;1;5
+73;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;03/01/2028 00:00;3;15
+74;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;04/01/2028 00:00;1;20
+75;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;05/01/2028 00:00;2;10
+76;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;06/01/2028 00:00;1;5
+77;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;07/01/2028 00:00;4;80
+78;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;08/01/2028 00:00;2;10
+79;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;09/01/2028 00:00;3;15
+80;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;10/01/2028 00:00;1;20
+81;1;Camiseta;Vestuário;Marca A;4;Joana;40;f;Vitória;11/01/2028 00:00;2;10
+82;2;Calça;Vestuário;Marca B;5;Mario;35;m;Belo Horizonte;12/01/2028 00:00;1;5
+83;1;Camiseta;Vestuário;Marca A;6;Josefa;50;f;Rio de Janeiro;13/01/2028 00:00;3;15
+84;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;14/01/2028 00:00;1;20
+85;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;15/01/2028 00:00;3;15
+86;2;Calça;Vestuário;Marca B;8;Mariana;25;f;Rio de Janeiro;16/01/2028 00:00;2;10
+87;1;Camiseta;Vestuário;Marca A;9;Joselito;40;m;Belo Horizonte;17/01/2028 00:00;1;5
+88;3;Sapato;Calçados;Marca C;10;Joelma;40;f;Vitória;18/01/2028 00:00;4;80
+89;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;19/01/2028 00:00;2;100
+90;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;20/01/2028 00:00;1;20
+91;3;Sapato;Calçados;Marca C;11;Josildo;40;m;Vitória;21/01/2028 00:00;2;40
+92;3;Sapato;Calçados;Marca C;12;Jorgete;40;m;Goiania;22/01/2028 00:00;4;40
+93;3;Sapato;Calçados;Marca C;13;Jenival;40;m;Ubatuba;23/01/2028 00:00;5;30
+94;3;Sapato;Calçados;Marca C;14;Jenildo;41;m;Uberaba;24/01/2028 00:00;6;30
+95;2;Calça;Vestuário;Marca B;15;Jorge;33;m;Mogi das Cruzes;25/01/2028 00:00;2;50
+96;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;26/01/2028 00:00;5;15
+97;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;27/01/2028 00:00;5;15
+98;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;28/01/2028 00:00;4;20
+99;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;29/01/2028 00:00;4;40
+100;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;30/01/2028 00:00;5;40
+101;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;31/01/2028 00:00;6;40
+102;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;01/02/2028 00:00;5;40
+103;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;02/02/2028 00:00;6;40
+104;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;03/02/2028 00:00;4;40
+105;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;04/02/2028 00:00;4;25
+106;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;02/01/2029 00:00;2;10
+107;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;03/01/2029 00:00;1;5
+108;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;04/01/2029 00:00;3;15
+109;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;05/01/2029 00:00;1;20
+110;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;06/01/2029 00:00;2;10
+111;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;07/01/2029 00:00;1;5
+112;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;08/01/2029 00:00;4;80
+113;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;09/01/2029 00:00;2;10
+114;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;10/01/2029 00:00;3;15
+115;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;11/01/2029 00:00;1;20
+116;1;Camiseta;Vestuário;Marca A;4;Joana;40;f;Vitória;12/01/2029 00:00;2;10
+117;2;Calça;Vestuário;Marca B;5;Mario;35;m;Belo Horizonte;13/01/2029 00:00;1;5
+118;1;Camiseta;Vestuário;Marca A;6;Josefa;50;f;Rio de Janeiro;14/01/2029 00:00;3;15
+119;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;15/01/2029 00:00;1;20
+120;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;16/01/2029 00:00;3;15
+121;2;Calça;Vestuário;Marca B;8;Mariana;25;f;Rio de Janeiro;17/01/2029 00:00;2;10
+122;1;Camiseta;Vestuário;Marca A;9;Joselito;40;m;Belo Horizonte;18/01/2029 00:00;1;5
+123;3;Sapato;Calçados;Marca C;10;Joelma;40;f;Vitória;19/01/2029 00:00;4;80
+124;2;Calça;Vestuário;Marca B;1;João;30;m;São Paulo;20/01/2029 00:00;2;100
+125;3;Sapato;Calçados;Marca C;3;José;40;m;Belo Horizonte;21/01/2029 00:00;1;20
+126;3;Sapato;Calçados;Marca C;11;Josildo;40;m;Vitória;22/01/2029 00:00;2;40
+127;3;Sapato;Calçados;Marca C;12;Jorgete;40;m;Goiania;23/01/2029 00:00;4;40
+128;3;Sapato;Calçados;Marca C;13;Jenival;40;m;Ubatuba;24/01/2029 00:00;5;30
+129;3;Sapato;Calçados;Marca C;14;Jenildo;41;m;Uberaba;25/01/2029 00:00;6;30
+130;2;Calça;Vestuário;Marca B;15;Jorge;33;m;Mogi das Cruzes;26/01/2029 00:00;2;50
+131;1;Camiseta;Vestuário;Marca A;1;João;30;m;São Paulo;27/01/2029 00:00;5;15
+132;2;Calça;Vestuário;Marca B;2;Maria;25;f;Rio de Janeiro;28/01/2029 00:00;5;15
+133;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;29/01/2029 00:00;4;20
+134;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;30/01/2029 00:00;4;40
+135;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;31/01/2029 00:00;5;40
+136;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;01/02/2029 00:00;6;40
+137;1;Camiseta;Vestuário;Marca A;3;José;40;m;Belo Horizonte;02/02/2029 00:00;5;40
+138;3;Sapato;Calçados;Marca C;1;João;30;m;São Paulo;03/02/2029 00:00;6;40
+139;3;Sapato;Calçados;Marca C;7;Josemar;30;m;São Paulo;04/02/2029 00:00;4;40
+140;1;Camiseta;Vestuário;Marca A;2;Maria;25;f;Rio de Janeiro;05/02/2029 00:00;4;25
